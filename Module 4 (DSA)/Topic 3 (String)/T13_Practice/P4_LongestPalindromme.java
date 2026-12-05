@@ -2,7 +2,7 @@ package T13_Practice;
 
 import java.util.Scanner;
 /*
- * Longest Palindromic Substring
+*Longest Palindromic Substring
 
 Write a Java program to find the longest palindromic substring in a given string. Your program should:
 1. Ask the user to input a string.
@@ -19,6 +19,14 @@ cbbd
 
 Sample Output
 bb
+
+Interview Q.
+Q.1 What is the Expand Around Center technique?
+It is a technique used to find palindromes by selecting a center and 
+expanding outward while the characters on both sides are equal.
+
+Q.2 Why are two center checks required?
+Because palindromes can have odd length (bab) or even length (abba).
  */
 public class P4_LongestPalindromme {
 	public static void main(String[] args) {
@@ -136,14 +144,33 @@ bab		*/
 		}
 
 		// Expand from the center and return palindrome length
-		private static int expandAroundCenter(String s, int left, int right) {
-		while (left >= 0 && right < s.length() && s.charAt(left) == s.charAt(right)) {
+		private static int expandAroundCenter(String s, int left, int right) {/*
+ It checks how far a palindrome can expand from its center and returns its length.
+- s → Original String
+- left → Left pointer
+- right → Right pointer	
+*left >= 0
+The left pointer must not go outside the String.
+*right < s.length()
+The right pointer must not go outside the String.
+*s.charAt(left) == s.charAt(right)
+The characters on both sides must be equal.
+If all conditions are true, the palindrome can expand.
+ */
+			while (left >= 0 && right < s.length() && s.charAt(left) == s.charAt(right)) {
 			left--;
 			right++;
 		}
 /*
+*left-- moves the left pointer one position backward.
+*right++ moves the right pointer one position forward.
+
+*return right - left - 1;
+This formula calculates the palindrome length.
+Suppose the palindrome is:
+bab
 After expansion, the pointers move one position beyond the palindrome.
-b  a  b
+b a b
 ↑     ↑
 left  right
 
@@ -153,7 +180,6 @@ right = 3;
 
 right - left - 1
 3 - (-1) - 1 = 3
-
 3
 The palindrome length is 3.
 */
