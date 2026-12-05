@@ -18,9 +18,9 @@ StringBuilder:
 
 StringBuffer:
 * This is like StringBuilder, but it is safe to use when there are multiple 
- tasks trying to change the text at the same time.
+  tasks trying to change the text at the same time.
 * It is slower than StringBuilder because it is built to handle multiple 
- users or processes safely.
+  users or processes safely.
 
 How Do They Help?
 The main advantage of StringBuilder and StringBuffer is that they do not 

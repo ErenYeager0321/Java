@@ -3,6 +3,7 @@ package T6_ConcatenationMethods;
 import java.util.Scanner;
 
 /*
+*append() is used to add something at the end of an existing StringBuilder or StringBuffer.
 Append Strings using StringBuffer
 Write a Java program that appends three strings using StringBuffer. Your program should:
 * Ask the user to input three strings.

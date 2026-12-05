@@ -21,6 +21,7 @@ public class T1_Palindrome {
 		// TODO: Ask user for input string
 		// TODO: Check if it is a palindrome
 		// TODO: Print result
+		System.out.println("Enter A String");
 		String s = sc.nextLine();
 		StringBuffer sb = new StringBuffer(s);
 		String s1 = new String(sb.reverse());

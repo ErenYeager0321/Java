@@ -7,7 +7,7 @@ public class T3_Int {
 		int b = 045; // If An Integer Has Prefix 0 So it will be treated as Ocatal Number
 		System.out.println(b);
 		
-		/* In Java If we put 0 First So Java Will Think We Octal No. , Java Consideres 0 As Octal No.
+		/* In Java If we put 0 First So Java Will Think as Octal No. , Java Consideres 0 As Octal No.
 		0 -> 000
 		1 -> 001
 		2 -> 010

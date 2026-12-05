@@ -11,9 +11,9 @@ public class T6_CharAtSpecPosition {
 	int a1 = sc.nextInt();
 	int a = a1 - 1;
 	if ( a >= 0 && a <= s.length() ) {
-	System.out.println("Character at position " + a1 + ": " + s.charAt(a));
+		System.out.println("Character at position " + a1 + ": " + s.charAt(a));
 	} else {
-	System.out.println("Invalid index.");
+		System.out.println("Invalid index.");
 	}
 	sc.close();
 	}

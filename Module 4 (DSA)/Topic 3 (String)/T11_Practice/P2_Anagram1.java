@@ -28,8 +28,8 @@ public class P2_Anagram1 {
 	        String s2 = "SILENT";
 	        char a[] = s1.toCharArray();// d
 	        char b[] = s2.toCharArray();
-	        Arrays.sort(a);
-	        Arrays.sort(b);
+	        Arrays.sort(a);//After Sorting [E, I, L, N, S, T], They Will Sort Alphabetical Order
+	        Arrays.sort(b);//After Sorting [E, I, L, N, S, T] Thats how we find Anagram
 	       if(Arrays.equals(a, b))
 	            System.out.println("Anagram");
 	      else

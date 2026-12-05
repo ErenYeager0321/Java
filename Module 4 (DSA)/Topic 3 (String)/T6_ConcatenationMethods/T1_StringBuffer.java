@@ -1,5 +1,9 @@
 package T6_ConcatenationMethods;
-
+/*
+* In Java, StringBuffer and StringBuilder are classes used to create and modify strings.
+They are similar to String, but the main difference is that String is immutable, whereas StringBuffer and
+StringBuilder are mutable(Can Be Changed).
+ */
 public class T1_StringBuffer {
 	public static void main(String[] args) {
 		StringBuffer sbf = new StringBuffer("Natsuki");

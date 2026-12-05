@@ -12,7 +12,7 @@ String Comparision:
 public class T1_Comparison1 {
 	public static void main(String[] args) {
 		String s1 = "Rama"; /* Here String is created without New Operator so 
-		It will go in Stringpool , where duplicates are not alowed( Only Once 
+		It will go in Stringpool , where duplicates are not allowed( Only Once 
 		That string will be created than 2nd String will use The Reference Of 1st String 
 		Ex. If 1st String Add/ref is 1000 then 2nd will use the Ref(1000) Of 1st String*/
 		String s2 = "Rama";

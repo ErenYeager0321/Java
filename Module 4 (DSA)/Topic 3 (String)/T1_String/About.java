@@ -1,5 +1,6 @@
+package T1_String;
 /*
-Strings   
+Strings    
 
 1.Immutable String - are such strings which cannot be changes once created
 Eg: name,DOB,Gender
@@ -9,7 +10,7 @@ Three Ways Of Creating Immutable String
 1) String s="Rama";
 2) String s=new String("Rama");
 3) char arr[]={'R','A','M','A'};
-  String s=new String(arr);
+  String s = new String(arr);
 
 2.mutable String - are such strings which can be changes once created
 Ex. email, address,
@@ -37,8 +38,9 @@ String fullName = "Rahul Sharma";
 String firstName = fullName.substring(0, 5); // Extract "Rahul"
 System.out.println("First Name: " + firstName);
 
-Instead of managing each character manually, Strings provide built-in methods that help you manipulate text effortlessly. These skills aren't just useful for interviews-they are
-essential in real-world programming.
+Instead of managing each character manually, Strings provide built-in 
+methods that help you manipulate text effortlessly. These skills aren't 
+just useful for interviews-they are essential in real-world programming.
 
 Conclusion: Strings Make Life Easier
 Without Strings, coding would be a challenge. You would have to handle each character individually, which would make your code long, messy, and prone to errors. But with Strings,
@@ -63,8 +65,8 @@ Summary of Key Points
 tasks.
 • Career Importance: Mastering Strings is crucial for technical interviews, where you'll face challenges like reversing strings, finding substrings, and checking for anagrams.
 • Conclusion: Strings simplify handling text in Java, making coding more efficient and preparing you for real-world projects and interviews.
+
 */
-package T1_String;
 
 public class About {
 

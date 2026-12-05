@@ -32,7 +32,27 @@ public class P1_StringRotManiplation {
 		n = n % len; // handle cases where n > length
 
 		String rotated = "";
-
+/*
+String str = "abcdef";
+Suppose n is 2 , For left
+str.substring(n) - substring(2) returns the String starting from index 2 until the end(cdef).
+str.substring(0, 2) - This returns characters from index 0 up to, but not including, index 2(ab).
+rotated = str.substring(n) + str.substring(0, n);
+rotated = "cdef" + "ab";
+ 
+For Right
+str.substring(len - n)
+Here:
+len = 6;
+n = 2;
+str.substring(6 - 2)
+str.substring(4)
+It returns the String starting from index 4(ef).
+str.substring(0, len - n)
+Here:
+str.substring(0, 4)
+It returns characters from index 0 to index 3
+*/
 		if (direction.equals("left")) {
 			rotated = str.substring(n) + str.substring(0, n);
 		} else if (direction.equals("right")) {

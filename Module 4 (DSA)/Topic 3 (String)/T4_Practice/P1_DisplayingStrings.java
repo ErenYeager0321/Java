@@ -22,21 +22,21 @@ public class P1_DisplayingStrings {
 		System.out.print("Enter a line of text: ");
 //		String userInput = sc.nextLine();
 		String s1 = sc.nextLine(); // Its created inside Stringpool 
-		String s2 = new String(s1); // Its created ouside Stringpool so thats why it has Different Reference
+		String s2 = new String(s1); // Its created ouside Stringpool Bcz Of 'new' , so thats why it has Different Reference. But Same Content
 		
 		// Step 2: Create strings
 		// String str1 = userInput; // Created using literal (actually interned if typed directly)
 		// String str2 = new String(userInput); // Created using new keyword (always a new object)
 		
 		// Step 3: Display both strings
-		System.out.println("String created using double quotes: " + s1);
+		System.out.println("String created using double quotes: " + s1);//(" ")Quotes
 		System.out.println("String created using new keyword: " + s2);
 		
 		// Step 4: Compare references using '=='
 		System.out.println("Are the two strings equal by '=='? " + (s1 == s2));
 	
 		// Step 5: Compare Content Of Strings Using equals()
-		System.out.println("Are the two strings equal by 'equals()'?" + s1.equals(s2));
+		System.out.println("Are the two strings equal by 'equals()'? " + s1.equals(s2));
 		sc.close();
 	}
 }
