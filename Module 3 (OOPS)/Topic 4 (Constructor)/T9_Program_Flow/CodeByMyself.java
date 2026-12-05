@@ -25,9 +25,8 @@ public class CodeByMyself {
 			System.out.println("Value of a "+a+" and b is "+b);
 			System.out.println(" ");
 		}
-	/*
-		After Blocks Constructor Executes So Constructor A and B values will be given to Methods
-		*/
+	/* After Blocks Constructor Executes So Constructor A and B values will be given to Methods */
+		
 	//Static Mehtod
 	static void display1(){
 		System.out.println("Static Method Execucted");

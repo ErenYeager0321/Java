@@ -6,14 +6,14 @@ public class Student {
 	String course;
 
 	public Student(String name, int rollNo, String courseName) {
-	studentName = name;
-	rollNumber = rollNo;
-	course = courseName;
+		studentName = name;
+		rollNumber = rollNo;
+		course = courseName;
 	}
 
 	public void displayDetails() {
-	System.out.println("Student Name: " + studentName);
-	System.out.println("Roll Number: " + rollNumber);
-	System.out.println("Course: " + course);
+		System.out.println("Student Name: " + studentName);
+		System.out.println("Roll Number: " + rollNumber);
+		System.out.println("Course: " + course);
 	}
 }

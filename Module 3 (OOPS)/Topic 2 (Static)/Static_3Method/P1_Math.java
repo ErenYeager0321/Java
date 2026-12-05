@@ -30,7 +30,7 @@ public class P1_Math {
 			MathOperations.mul(a, b);
 			} else {
 			MathOperations.div(a, b);
-			}
+		}
 	}
 }
 

@@ -10,6 +10,7 @@ public class About {
 	The play starts (main() method runs).
 	New actors (objects) enter — they put on makeup (instance variables), change costumes (instance blocks), and then say their first line (constructor).
 	Then, the story progresses through scenes (methods).
+	
 	Why is It Important for You?
 	When you know the flow:
 	You know what happens before and after main()

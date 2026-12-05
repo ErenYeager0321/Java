@@ -3,7 +3,7 @@ package T9_Program_Flow;
 public class Question_Find {
 	/*
 	 Question - Find Who Wil Execute First Constructor Static/Non Static Block
-	 
+	 Ans - 1 Blocks 2 Constructor 3 Mthods
 	A Class Can Contain Max. 7 thing 
 	1 Static Variable
 	2 Staic Block

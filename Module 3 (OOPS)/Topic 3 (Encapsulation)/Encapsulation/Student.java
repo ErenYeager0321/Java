@@ -23,7 +23,7 @@ public class Student {
 	
 	//Name SETTER
 	public void setName(String y) {
-//		if()//Positive value hogi tab hi lenge 
+//		if()
 		name = y;
 //		else
 //		Stirng = defaultname;
@@ -35,7 +35,7 @@ public class Student {
 	
 	//Marks
 	public void setmarks(int z) {
-		if(z>35)//Positive value hogi tab hi lenge 
+		if(z>35)
 		marks = z;
 		else
 		marks = ++defaultmarks;

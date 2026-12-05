@@ -5,6 +5,7 @@ public class AnimalApp2 {
 		Animal res=AnimalApp2.sendAnimalObject();
 		System.out.println(res);
 		}
+	
 		public static Animal sendAnimalObject() {
 //		Animal b = new Animal();
 //			System.out.println(b);

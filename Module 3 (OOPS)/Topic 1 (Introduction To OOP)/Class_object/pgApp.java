@@ -11,5 +11,7 @@ public class pgApp {
 		p.customerName="Ramesh";
 		p.accomadateCustomer();
 		p.provideOtherServices();
+		System.out.println(p.id);
+		System.out.println(p.address);
 		}
 }

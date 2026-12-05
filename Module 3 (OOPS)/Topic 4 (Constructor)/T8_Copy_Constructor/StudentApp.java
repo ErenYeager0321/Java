@@ -12,7 +12,7 @@ public class StudentApp {
 		this will increase time and space complexity bcz Agar bahut saare variable honge to saaro ko call krna pdega
 		System.out.println(CopyCons.id+" "+CopyCons.name+" "+CopyCons.marks);
 	*/
-	    Student Copy2 = new Student(OrgObj);
+	    Student Copy2 = new Student(OrgObj);// Copy Constructor
 	    System.out.println(Copy2.id+" "+Copy2.name+" "+Copy2.marks);
 		
 	}

@@ -3,14 +3,21 @@ package T7_Cons_Overloading;
 public class About {
 	/*
 	Constructor Overloading --> When Method Have Same Name With Different Signatures/Parameters
-								  Create objects with different initial states
-								  No return type, not even void
-								  Called automatically via new
-								  Must match the class name
+								Create objects with different initial states
+							 	No return type, not even void
+								Called automatically via new
+								Must match the class name
 	Method Overloading --> Perform the same operation with different inputs
-							Any valid method name
-							Can have different return types
+						   Any valid method name
+						   Can have different return types
 		
+ *Interview Question
+Q. What is the difference between Constructor Overloading and Method Overloading?
+	Constructor Overloading 				Method Overloading
+Constructor name must match class name. 	Methods can have any valid name.
+Used to initialize objects. 				Used to perform different operations.
+Called automatically when an object is created. 	Called explicitly.
+Has no return type. 						Can have a return type.
 	  
   * Standard Definition:
 	Constructor overloading in Java means having more than one constructor in the

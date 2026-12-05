@@ -8,7 +8,6 @@ public class Static_Method {
 		
 		2. if a method is generic(same for everything means common)
 	
-	*
 	*/	
 	}
 }

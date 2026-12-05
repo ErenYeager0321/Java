@@ -8,10 +8,11 @@ public class P4_Static_TemperatureConverter {
 		Scanner sc = new Scanner(System.in);
 		String c = sc.next();
 		double a = sc.nextDouble();
+		
 		if(c.equals("Celsius")) {
-		System.out.println("Temperature in Fahrenheit: "+TC.ctf(a));
+			System.out.println("Temperature in Fahrenheit: "+TC.ctf(a));
 		} else if (c.equals("Fahrenheit")) {
-		System.out.println("Temperature in Celsius: "+TC.ftc(a));
+			System.out.println("Temperature in Celsius: "+TC.ftc(a));
 		}
 	}
 }

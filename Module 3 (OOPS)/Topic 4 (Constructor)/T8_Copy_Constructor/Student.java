@@ -16,7 +16,7 @@ public class Student {
 	}
 	
 	// Copy Constructor jisme bhi parameter same name as class ho wo CC hoga
-	public Student(Student ref) {
+	public Student(Student ref) {// ref is obj here
 		this.id = ref.id;
 		this.name = ref.name;
 		this.marks = ref.marks;
@@ -26,19 +26,19 @@ public class Student {
 	public int getId() {
 		return id;
 	}
-	public void setId(int id) {
-		this.id = id;
-	}
 	public String getName() {
 		return name;
 	}
-	
-	//Setters
-	public void setName(String name) {
-		this.name = name;
-	}
 	public int getMarks() {
 		return marks;
+	}
+	
+	//Setters
+	public void setId(int id) {
+		this.id = id;
+	}
+	public void setName(String name) {
+		this.name = name;
 	}
 	public void setMarks(int marks) {
 		this.marks = marks;

@@ -1,12 +1,12 @@
 package Class_object;
 
 public class pg {
-	//DataMembers , Properties , Instance variables , attributes , f KodNest
+	//Contains DataMembers , Properties , Instance variables , attributes , f KodNest
 	String name;
 	String address;
 	int id;
 	String customerName;
-    ////Member Functions , Behaviours , Functionalities
+    // Member Functions , Behaviours , Functionalities
 	void accomadateCustomer() {
 	System.out.println(name+" PG is accomadating customer "+customerName);
 	}

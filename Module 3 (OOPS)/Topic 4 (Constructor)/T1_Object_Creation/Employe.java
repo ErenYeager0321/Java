@@ -1,16 +1,16 @@
 package T1_Object_Creation;
 
 public class Employe {
-	/*  Constructor - A Constructor is a Setter which has same NAME as CLASS and No Return Type(VOID)
+	/*  Constructor - A Constructor is a Setter which has the same NAME as CLASS and No Return Type(VOID)
 	 *  It is called at the time of object creation not after creating the object
 	 *  Constructor Overloading --> When Method Have Same Name With Different Signatures/Parameters
-								  Create objects with different initial states
-								  No return type, not even void
-								  Called automatically via new
-								  Must match the class name
+									Create objects with different initial states
+									No return type, not even void
+									Called automatically via new
+									Must match the class name
 		Method Overloading --> Perform the same operation with different inputs
-							Any valid method name
-							Can have different return types
+							   Any valid method name
+							   Can have different return types
 		
 		class Box {
 		    int w, h;

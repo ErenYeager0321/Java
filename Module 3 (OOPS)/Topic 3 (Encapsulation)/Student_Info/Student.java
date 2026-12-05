@@ -5,17 +5,17 @@ class Student {
 	private String name;
 	private int age;
 	
+	//GETTERS
 	public int getRollNumber() {
 		return rollNumber;
 	}
-	
 	public String getName() {
 		return name;
 	}
-	
 	public int getAge() {
 		return age;
 	}
+	
 	//SETTER can take Setter In One but cant make Getter in one
 	public void setData(int rollN , String n , int a) {
 		rollNumber = rollN;

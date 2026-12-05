@@ -34,5 +34,5 @@ class AppConfig {
 	}
 
 // Static block to initialize the static variables
-// Static methods to get the values of the static variables
+// Static methods to get the values of the static variables from Static blocks
 }

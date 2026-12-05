@@ -6,7 +6,7 @@ public class P_Printer {
 	}
 }
 class Printer {
-public void print() {
-System.out.println("Hello, World!");
-}
+	public void print() {
+	System.out.println("Hello, World!");
+	}
 }

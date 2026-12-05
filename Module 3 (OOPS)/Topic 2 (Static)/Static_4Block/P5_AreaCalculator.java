@@ -9,12 +9,12 @@ public class P5_AreaCalculator {
 		String s = sc.next();
 
 		if(s.equals("Rectangle")) {
-		int a = sc.nextInt();
-		int b = sc.nextInt();
-		System.out.println("The area of the rectangle is: "+A.rec(a,b));
+			int a = sc.nextInt();
+			int b = sc.nextInt();
+			System.out.println("The area of the rectangle is: "+A.rec(a,b));
 		} else {
-		double e = sc.nextDouble();
-		System.out.println("The area of the circle is: "+A.cr(e));
+			double e = sc.nextDouble();
+			System.out.println("The area of the circle is: "+A.cr(e));
 		}
 	}
 }
