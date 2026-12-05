@@ -13,15 +13,14 @@ public interface Shape {
 final class circle implements Shape {
 	private int radius;
 	float area;
-	
+	   
 	public circle() {
-		
-	}
-	public int getRadius() {
-		return radius;
 	}
 	public void setRadius(int radius) {
 		this.radius = radius;
+	}
+	public int getRadius() {
+		return radius;
 	}
 	@SuppressWarnings("resource")
 	@Override

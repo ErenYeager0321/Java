@@ -11,7 +11,7 @@ public class CalcApp {
 		Calc c2 = (a,b)->(a*b);
 		Calc c3 = (a,b)->(a/b);
 		System.out.println("Enter Number");
-		System.out.println(c.cal(sc.nextInt(), sc.nextInt()));
+		System.out.println(c.cal(+sc.nextInt(), +sc.nextInt()));
 		System.out.println(c1.cal(sc.nextInt(), sc.nextInt()));
 		System.out.println(c2.cal(sc.nextInt(), sc.nextInt()));
 		System.out.println(c3.cal(sc.nextInt(), sc.nextInt()));

@@ -4,6 +4,7 @@ What Exactly is Method Overloading?
 Standard Definition:
 Method Overloading means having multiple methods with the same name but different parameters (number or
 type) in the same class.
+
 Simple Explanation:
 Let's say you have a mobile app where users can search for restaurants. Some people search by name, some by location,
 and some by food type. Instead of creating three different methods like searchByName(), search ByLocation(), and

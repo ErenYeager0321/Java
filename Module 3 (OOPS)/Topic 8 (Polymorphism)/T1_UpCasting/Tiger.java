@@ -5,6 +5,7 @@ public class Tiger extends Animal {
 	void eat() {
 		System.out.println("Tiger Is Hunting And Eating");
 	}
+	// Child Specific Method
 	void run() {
 		System.out.println("Tiger Is Running");
 	}

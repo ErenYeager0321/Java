@@ -17,17 +17,20 @@ class Button {
 				System.out.println("Button '" + label + "' was clicked!");
 			}
 		};
+		listener.onClick();
 	}
 }
 public class P1_Button {
 	public static void main(String[] args) {
 	Button submitButton = new Button("Submit");
-	submitButton.setOnClickListener(new ClickListener() {
-	public void onClick() {
-	System.out.println("Submit button clicked!");
-	}
-	});
 	submitButton.click();
+	submitButton.setOnClickListener(new ClickListener() {
+		@Override
+		public void onClick() {
+			System.out.println("Submit Button Clicked");
+		}
+	});
+	
 	}
 }
 

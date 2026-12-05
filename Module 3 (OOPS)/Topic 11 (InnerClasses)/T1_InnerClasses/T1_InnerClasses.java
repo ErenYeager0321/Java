@@ -1,13 +1,14 @@
 package T1_InnerClasses;
 /*
 	What Does Inner Class Mean?
-	Empty classes: An inner class is a class defined inside another class. It's like having a helper inside your main job, ready to assist whenever needed. You don't use an inner class for everything, but it's helpful when certain things only exist in the outer class and won't be used anywhere else.
+	Empty classes: An inner class is a class defined inside another class. 
+	It's like having a helper inside your main job, ready to assist whenever 
+	needed. You don't use an inner class for everything, but it's helpful 
+	when certain things only exist in the outer class and won't be used 
+	anywhere else.
 	• The boss is a doctor (outer class).
 	• The doctor's dog is a pet (inner class) that helps your work (specific functionality).
 	• The doctor is only there because of the dog - you don't need to put your dog anywhere else.
-	
-	404
-	This page could not be found.
 	
 	Why Are Inner Classes Useful?
 	• Organizing Code Better:
@@ -77,14 +78,14 @@ package T1_InnerClasses;
 	
 	class Person {
 	void displayMessage() {
-	class LocalMessage {
-	void printMessage() {
-	System.out.println("This is a local message!");
-	}
-	}
-	LocalMessage msg = new LocalMessage();
-	msg.printMessage();
-	}
+		class LocalMessage {
+			void printMessage() {
+			System.out.println("This is a local message!");
+			}
+		}
+		LocalMessage msg = new LocalMessage();
+		msg.printMessage();
+		}
 	}
 	
 	Explanation:

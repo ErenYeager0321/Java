@@ -3,7 +3,7 @@ package T4_Practice;
 
 abstract class Bird {//Abstract Class
     abstract void eat();
-    abstract void fly();//Abstract Msethod
+    abstract void fly();//Abstract Method
 }
 
 abstract class Eagle extends Bird {

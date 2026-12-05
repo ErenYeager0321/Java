@@ -29,8 +29,8 @@ class Car extends Vehicle {
 
 public class T1_Reference {
 	public static void main(String[] args) {
-	Vehicle myCar = new Car();
-		myCar.run(); // Outputs: Car is running smoothly.
+	Vehicle myCar = new Car();//UpCasting
+	myCar.run(); // Outputs: Car is running smoothly.
 	}
 }
 

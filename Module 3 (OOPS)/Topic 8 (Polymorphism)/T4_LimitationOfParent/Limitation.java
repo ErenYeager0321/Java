@@ -1,6 +1,6 @@
 package T4_LimitationOfParent;
 
-/* Limitaton is that PArent Child Reference Cant access Child specialized method so we use DownCasting , 
+/* Limitaton is that Parent Child Reference Cant access Child specialized method so we use DownCasting , 
  * but the class should be the instance of the reference 
  */
 
@@ -25,7 +25,7 @@ class PhyTeacher extends Teacher{
 		System.out.println(name+"PhyTeacher Is Teaching ");
 	}
 	public void dolawexp() {
-		System.out.println("teacher Is Doing Exp");
+		System.out.println("PhyTeacher Is Doing Exp");
 	}
 }
 
@@ -50,7 +50,13 @@ class College {
 	public static void accept(Teacher ref) {//PolyMorphism is Teacher ref , Making Static Because Gonna use this only for All Class
 	ref.markAttendance();
 	ref.teach();
-//	ref.sleep();Cant Access Specialized use DownCasting
+//	ref.sleep();Cant Access Child Specific Methods use DownCasting
+//	((PhyTeacher) ref).dolawexp(); Idhar direct DownCasting Se Error Aa Jaygega
+	
+/*
+2. What does instanceof mean?
+instanceof checks whether an object belongs to a particular class or its subclass.	  
+ */
 	
 	if(ref instanceof PhyTeacher)
 		((PhyTeacher) ref).dolawexp();
@@ -62,7 +68,7 @@ class College {
 public class Limitation {
 	public static void main(String[] args) {
 		//3rd(Main) Final Polymorphism , Static Method
-		College.accept(new PhyTeacher("Emilia"));
-		College.accept(new ChemTeacher("Rem"));
+		College.accept(new PhyTeacher("Emilia "));
+		College.accept(new ChemTeacher("Rem "));
 	}
 }

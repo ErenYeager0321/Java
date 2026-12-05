@@ -1,6 +1,5 @@
 package T3_Polymorphism_Practice;
 
-
 class Plane {
     void takeOff() {
         System.out.println("Plane is taking off");
@@ -62,5 +61,15 @@ public class P6_Plane {
 		Process.op(new PassengerPlane());
 		Process.op(new CargoPlane());
 		Process.op(new FighterPlane());
+		System.out.println("------//------");
+		fly(new PassengerPlane());
+		fly(new CargoPlane());
+		fly(new FighterPlane());
+		
+	}
+	public static void fly(Plane p) {
+		p.takeOff();
+		p.fly();
+		p.land();
 	}
 }

@@ -29,14 +29,14 @@ Difference btw Abstract And Interface
 9.Both can have Main Method 
   interface can only have Main Method when it is static
 
-Abstract Class	                               Interface
-1.Declared using abstract keyword.	         Declared using interface keyword.
-2.Can have abstract and non-abstract methods.	 Can have abstract, default, static and private methods.
-3.Can have constructors.	                     Cannot have constructors.
-4.Can have instance variables.	             Variables are by default public static final.
-5.Supports single inheritance.	             Supports multiple inheritance.
-6.A class extends an abstract class.	         A class implements an interface.
-7.Methods can have any access modifier.	     Abstract methods are public by default.
+Abstract Class	                              	 Interface
+1.Declared using abstract keyword.	         	Declared using interface keyword.
+2.Can have abstract and non-abstract methods.	Can have abstract, default, static and private methods.
+3.Can have constructors.	                    Cannot have constructors.
+4.Can have instance variables.	             	Variables are by default public static final.
+5.Supports single inheritance.	             	Supports multiple inheritance.
+6.A class extends an abstract class.	        A class implements an interface.
+7.Methods can have any access modifier.	     	Abstract methods are public by default.
 8.Used when classes share common properties and behaviour.	Used to define a common contract for different classes.
 
 

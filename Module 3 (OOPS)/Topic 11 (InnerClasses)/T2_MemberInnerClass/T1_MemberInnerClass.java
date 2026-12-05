@@ -1,7 +1,11 @@
 package T2_MemberInnerClass;
 /*
 What Are Member Inner Classes?
-A Member Inner Class is a class that is defined inside another class. It is like a helper class that works closely with the outer class and has access to all the variables and methods of the outer class, even private ones. You can think of a Member Inner Class as a younger sibling who always helps you with tasks and knows all your secrets.
+A Member Inner Class is a class that is defined inside another class. 
+It is like a helper class that works closely with the outer class and 
+has access to all the variables and methods of the outer class, even 
+private ones. You can think of a Member Inner Class as a younger sibling 
+who always helps you with tasks and knows all your secrets.
 
 How to Create a Member Inner Class?
 To create a Member Inner Class, you simply define the inner class inside the outer class. Here's the basic structure:
@@ -16,6 +20,8 @@ How This Code Works:
 2. Inner Class (Student): This class is defined inside the School class. The Student class can access the schoolName variable from the outer class because it is a member of the outer class. It also has a method introduce() to introduce itself with the school name.
 3. Method to Use the Inner Class: Inside the School class, we have a method showStudentInfo(). This method creates an object of the inner class Student and calls its introduce() method.
 4. In the Main class, we create an object of the outer class School and use the method showStudentInfo() to display information about the student.
+
+
 */
 
 //Outer class

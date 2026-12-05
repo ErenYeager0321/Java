@@ -1,13 +1,18 @@
 package T1_Interface_Practice;
 
-public interface P1_Trigno {
+/*
+ * The class *Math contains methods for performing basic numeric operations 
+ * such as the elementary exponential, logarithm, square root, and 
+ * trigonometric functions.
+ */
+interface Trigno {
 	double sin(int a);
 	double cos(int b);
 	double tan(int c);
 	double cot(int d);
 }
 
-class Operation implements P1_Trigno {
+class Operation implements Trigno {
 
     public double sin(int a) {
         return Math.sin(Math.toRadians(a));
@@ -26,10 +31,10 @@ class Operation implements P1_Trigno {
     }
 }
 
-class TrignoOperations	 {
+public class P1_Trigno	 {
     public static void main(String[] args) {
 
-        P1_Trigno ref = new Operation();
+        Trigno ref = new Operation();
 
         System.out.println("Sin: " + ref.sin(90));
         System.out.println("Cos: " + ref.cos(90));

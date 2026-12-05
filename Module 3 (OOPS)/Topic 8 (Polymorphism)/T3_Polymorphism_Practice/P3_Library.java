@@ -14,8 +14,9 @@ class Book {
 
 public class P3_Library {
 	public static void main(String[] args) {
-		Book b = new Book();
-		managebook(b);
+//		Book b = new Book();
+//		managebook(b);
+		managebook(new Book());
 	}
 	
 	public static void managebook(Book b) {

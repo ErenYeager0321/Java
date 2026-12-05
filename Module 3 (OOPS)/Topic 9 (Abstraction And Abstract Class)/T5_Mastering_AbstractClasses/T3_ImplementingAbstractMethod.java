@@ -5,12 +5,12 @@ When a class extends an abstract class, it must implement all the abstract metho
 abstract. This ensures that every subclass has the specific behavior that was declared in the parent abstract class.
 Example:
 abstract class Animal {
-abstract void makeSound();
+	abstract void makeSound();
 }
 class Dog extends Animal {
-void makeSound() {
-System.out.println("Bark");
-}
+	void makeSound() {
+	System.out.println("Bark");
+	}
 }
 abstract class Cat extends Animal {
 // Does not implement makeSound method

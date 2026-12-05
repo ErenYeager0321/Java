@@ -13,7 +13,7 @@ Here, Rectangle is a concrete class because it has a fully defined method
 calculateArea().
 */
 public class T2_AbstractVsConcrete {
-	class Rectangle {
+	class Rectangle {//InnerClass
 		int length;
 		int breadth;
 

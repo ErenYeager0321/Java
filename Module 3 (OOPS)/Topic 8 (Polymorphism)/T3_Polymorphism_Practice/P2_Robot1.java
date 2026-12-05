@@ -45,11 +45,15 @@ public class P2_Robot1 {
 //	1st	OpRobots.operate(new CleaningRobot());
 //		OpRobots.operate(new IndustrialRobot());
 	    
-		/* 2nd */	
-		CleaningRobot cr  = new CleaningRobot();
-		operate(cr);
-		IndustrialRobot ir  = new IndustrialRobot();
-		operate(ir);
+// 2nd 	
+//		CleaningRobot cr  = new CleaningRobot();
+//		operate(cr);
+		operate(new CleaningRobot());
+		
+//		IndustrialRobot ir  = new IndustrialRobot();
+//		operate(ir);
+		operate(new IndustrialRobot());
+		
 	}
 	
 	// 2nd

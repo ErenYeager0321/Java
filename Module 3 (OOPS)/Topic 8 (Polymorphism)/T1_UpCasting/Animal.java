@@ -5,6 +5,6 @@ public class Animal {
 		System.out.println("Animal Is Eating");
 	}
 	void sleep() {
-		System.out.println("Anmal Is Sleeping");
+		System.out.println("Animal Is Sleeping");
 	}
 }

@@ -35,8 +35,6 @@ public class Greeting {
 		};	
 		g.greet();
 		g.greetuser("Haimiya Senpai");
-		
-		
 	}		
 }	
 		

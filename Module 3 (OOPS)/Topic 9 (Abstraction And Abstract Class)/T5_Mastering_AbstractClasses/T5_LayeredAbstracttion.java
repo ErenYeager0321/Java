@@ -1,7 +1,9 @@
 package T5_Mastering_AbstractClasses;
 /*
 6. Layered Abstraction:
-In Java, you can have layered abstraction, where one abstract class extends another. This is helpful when you need a multi-level hierarchy, and each level can define more abstract methods for subclasses to implement.
+In Java, you can have layered abstraction, where one abstract class extends 
+another. This is helpful when you need a multi-level hierarchy, and each 
+level can define more abstract methods for subclasses to implement.
 Example:
 
 
@@ -15,7 +17,7 @@ all abstract methods.
 abstract class Calci1 {
 	public abstract void add();
 	public void sub() {
-	System.out.println("Subtraction method in Calci1");
+		System.out.println("Subtraction method in Calci1");
 	}
 }
 
@@ -23,21 +25,30 @@ abstract class Calci2 extends Calci1 {
 	public abstract void multiply();
 	public abstract void divide();
 }
+
 class Calculator extends Calci2 {
 	public void add() {
-	System.out.println("Addition functionality");
+		System.out.println("Addition functionality");
 	}
 	public void subtract() {
-	super.sub();
-	System.out.println("Subtraction functionality");
+		super.sub();
+		System.out.println("Subtraction functionality");
 	}
 	public void multiply() {
-	System.out.println("Multiplication functionality");
+		System.out.println("Multiplication functionality");
 	}
 	public void divide() {
-	System.out.println("Division functionality");
+		System.out.println("Division functionality");
 	}
 }
 public class T5_LayeredAbstracttion {
-
+	public static void main(String[] args) {
+		Cal(new Calculator());
+	}
+	public static void Cal(Calculator c) {
+		c.add();
+		c.subtract();
+		c.multiply();
+		c.divide();
+	}
 }

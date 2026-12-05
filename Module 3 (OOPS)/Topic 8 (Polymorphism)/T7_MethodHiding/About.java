@@ -1,5 +1,13 @@
 package T7_MethodHiding;
 /*
+*Method Hiding in Java
+Method Hiding occurs when a child class defines a static method with the same name and signature as a
+static method in its parent class.
+
+*In simple words, when both parent and child classes have a static method with the same signature, the child
+ class's method hides the parent class's method.
+*It is different from Method Overriding.
+
 What Exactly is Method Hiding?
 Standard Definition:
 Method Hiding happens when a static method in the child class has the same 
@@ -28,7 +36,7 @@ class Demo{
 		System.out.println("Hello From PARENT");
 		}
 	static void sample() {
-		System.out.println("Sampling from parent");
+		System.out.println("Sampling from PARENT");
 		}
 }
 
@@ -49,5 +57,23 @@ public class About {
 		d1.sample();//===> Demo1.sample() Here Child Sample is Hidden For Demo Type , If Demo1 parent sample will be hidden , 
 		//Static Cant Be Override , It belongs to which type we calling it whether it is reference and type(d1.sample or Demo1.sample) , 
 		//like here Demo will call the Parent Sample And Demo1 Will Call the CHild sample
-		}
+		
+		Demo.sample();
+		Demo1.sample();
+/*
+*Method Hiding
+Happen with static methods
+Static methods are hidden
+Compile-time binding
+Depends on reference type
+Runtime polymorphism does not apply
+
+*Method Overriding
+Happens with instance methods
+Instance methods are overridden
+Runtime binding
+Depends on actual object
+Runtime polymorphism applies
+	 */
+	}
 }

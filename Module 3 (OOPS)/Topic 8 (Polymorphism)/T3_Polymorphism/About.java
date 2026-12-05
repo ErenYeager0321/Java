@@ -2,7 +2,7 @@ package T3_Polymorphism;
 /* 
     Interview Definition 
     It is one of the pillar of object orientation.
- 	Polymorphism is a process where a single entity
+ 	Polymorphism is a process where a single entity,
 	entity like a variable or a method or an object
 	taking multiple forms.
 	Adv. - The advantage of polymorphism is flexibility and
@@ -11,17 +11,16 @@ package T3_Polymorphism;
 	There are two types of polymorphism, 
 	compile time polymorphism, runtime polymorphism.
 	
-	Compile time polymorphism is also called as virtual
+	*Compile time polymorphism is also called as virtual
 	polymorphism or false polymorphism or static
 	polymorphism.
 	**To achieve compile time polymorphism we go for
-	method overloading wherein in one class we will
+	method overloading where in one class we will
 	have multiple methods with the same name but
 	difference in the signature.
  
- 	Next we have true polymorphism or true
-	polymorphism or runtime polymorphism or
-	dynamic polymorphism, static, dynamic virtual true
+ 	*Next we have true polymorphism or runtime polymorphism 
+ 	or dynamic polymorphism, static, dynamic virtual true
 	the compile time, runtime this opposite words.
 	
 	**Runtime polymorphism can be achieved using
@@ -35,9 +34,7 @@ package T3_Polymorphism;
 	Casting - And up casting is the process of converting child
 	type reference to parent type.
 	
- 	
 	What Exactly is Polymorphism?
-	
 	*PolyMorphism is Used to Reduce the Code which Reduce Complexity
 	*Wihtout UpCasting And Flexible Method(Which can Accept Anything) And Method Overriding There is No PolyMorphism
 	

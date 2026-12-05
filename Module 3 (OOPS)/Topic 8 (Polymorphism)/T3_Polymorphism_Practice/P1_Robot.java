@@ -26,10 +26,12 @@ public class P1_Robot {
 	/*	1st Method
 	    Operate op = new Operate();
 		op.oper(new Robot());  
-		*/
+	*/
 		// 2nd Method
-		Robot r = new Robot();
-		operate(r);
+//		Robot r = new Robot();
+//		operate(r);
+		
+		operate(new Robot());// Without wasting these 2 lines we can write like this
 	}
 	
 	// 2nd Method	

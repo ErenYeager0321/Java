@@ -4,7 +4,7 @@ class School1 {
 	private String name;
 	
 	public School1(String name) {
-	this.name = name;
+		this.name = name;
 	}
 
 	class Classroom {
@@ -12,12 +12,12 @@ class School1 {
 		private String subject;
 	
 		public Classroom(int roomNumber, String subject) {
-		this.roomNumber = roomNumber;
-		this.subject = subject;
+			this.roomNumber = roomNumber;
+			this.subject = subject;
 		}
 	
 		public void displayInfo() {
-		System.out.println(name + " - Room " + roomNumber + ": " + subject + " class");
+			System.out.println(name + " - Room " + roomNumber + ": " + subject + " class");
 		}
 	}
 }

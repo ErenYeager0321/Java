@@ -19,6 +19,8 @@ public class P4_Restaurant {
 		new P4_Restaurant().processorder(o);
 		System.out.println("------//------");
 		processorder(o);
+		System.out.println("------//------");
+		processorder(new Order());
 	}
 	
 	public static void processorder(Order o) {

@@ -1,15 +1,18 @@
 package T3_StaticNestedClass;
 /*
 What Are Static Nested Classes?
-A Static Nested Class is a class defined inside another class with the static keyword. Unlike Member Inner Classes, which are tied to the outer class's instance, a Static Nested Class doesn't need an instance of the outer class to exist. It's like your cousin who's part of the family but doesn't need to live with you to be involved in family events.
+A Static Nested Class is a class defined inside another class with the static 
+keyword. Unlike Member Inner Classes, which are tied to the outer class's 
+instance, a Static Nested Class doesn't need an instance of the outer class 
+to exist. It's like your cousin who's part of the family but doesn't need to 
+live with you to be involved in family events.
 
 How to Create a Static Nested Class?
-To create a Static Nested Class, you simply define the inner class inside the outer class and use the static keyword. Here's the basic structure:
+To create a Static Nested Class, you simply define the inner class inside 
+the outer class and use the static keyword. Here's the basic structure:
 
 1. Outer Class: This is the main class.
 2. Static Nested Class: Inside the outer class, use the static keyword to define the nested class
-
-
 
 How This Code Works:
 1. Outer Class (Library): This represents a library. It has a private field libraryName, but the Library class itself is not required to create the Book class.

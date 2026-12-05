@@ -1,21 +1,57 @@
 package T1_Abstraction;
 /*
-Abstract - Means not Having the clarity of something , it always hides something ,  something which is abstract will not exist in the real world
-Ex. -  plane is flying but dont know it will fly high low , fast or slow
+Abstract - Means not Having the clarity of something , it always hides something , Something which is abstract will not exist in the real world
+Ex. -  plane is flying but dont know it will fly high low , fast or slow.
+IMP
+*A class can only extend 1 abs class
+*IT CAN HAVE CONSTRUCTOR , for super constructor chaining we need constructor
+*Multiple inheritance isnt possible in abstract but possible in interface
 
 Abstract Method -  A method that does not have implementation or body that has
-only declaration is called abstract method.
+only declaration is called abstract method. it never has any body.They Only can 
+have body when these are inherited.
 
 Abstract Class  -  A class that is declared using abstract keyword that contains
 abstract methods or at least one abstract method becomes abstract class.
-* We Can create the reference of the Abstract Class but cannt create the *Object
+* We Can create the reference of the Abstract Class but cant create the *Object
 * thats why we use Abstract to not make the object
 
-Pure Abstraction -  A Abstract class whichhave only Abstract method Are Pure Abstraction.
+Pure Abstraction -  A Abstract class which have only Abstract method Are Pure Abstraction.
 Impure Abstraction - A Abstract Which Has Both Abstract And Concrete Method Or Only Concrete Method IsIMpure Abstraction.
 					*If a A AbsClass Has Only Concrete Methods so it is created bcz we dont wanna make obj of it
+
+Abstraction in Java
+Abstraction is one of the four main pillars of OOPs. It means hiding 
+implementation details and showing only essential information to the user.
+In simple words, Abstraction focuses on what an object does rather than how it does it.
+
+2. How to Achieve Abstraction in Java?
+Java provides two ways to achieve abstraction:
+1. Abstract Class
+2. Interface
+
+3. Abstract Class
+An abstract class is a class declared using the abstract keyword.
+It can contain:
+* Abstract methods (methods without a body).
+* Non-abstract methods (methods with a body).
+* Constructors.
+* Variables.
+
+5. Abstract Class vs Interface
+Abstract Class 								Interface
+Declared using abstract class 			Declared using interface
+Extended using extends 					Implemented using implements
+Can have constructors 					Cannot have constructors
+Can have instance variables 			Fields are public, static and final
+Can have abstract and concrete methods  Can have abstract, default, static and private methods
+A class can extend only one Absclass 		A class can implement multiple interfaces
+
 Standard Definition:
-Abstraction in Java is the concept of hiding the internal details of a system and showing only the essential features. It allows you to simplify complex systems by focusing only on what is important, without worrying about how things work behind the scenes.
+Abstraction in Java is the concept of hiding the internal details of a system 
+and showing only the essential features. It allows you to simplify complex 
+systems by focusing only on what is important, without worrying about how 
+things work behind the scenes.
 
 Why is Abstraction Important?
 1. Simplifies Complexity:

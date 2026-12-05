@@ -1,7 +1,12 @@
 package T4_LocalInnerClass;
 /*
 What Are Local Classes?
-A Local Class is a class defined inside a method of the outer class. Unlike other inner classes, a Local Class exists only during the execution of the method in which it is defined. Once the method finishes executing, the local class is no longer available. It's like having a helper who comes in to do a specific job and leaves when the job is done.
+A Local Class is a class defined inside a method of the outer class. Unlike 
+other inner classes, a Local Class exists only during the execution of the 
+method in which it is defined. Once the method finishes executing, the local 
+class is no longer available. It's like having a helper who comes in to do a 
+specific job and leaves when the job is done.
+
 How to Create a Local Class?
 To create a Local Class, you define the class inside a method of the outer class. Here's the basic structure:
 1. Outer Class: The main class where the method resides.

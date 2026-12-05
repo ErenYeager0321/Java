@@ -32,7 +32,7 @@ Real-World Applications of Abstraction
 
 */
 abstract class Teacher {
-	abstract void markAttendance();// with abstract we can use method without body and these can be override too
+	abstract void markAttendance();// with abstract we cant do implementation of method , without body and these can be override too
 //	{
 //		System.out.println("Teacher is marking Atendance");
 //	}
@@ -71,7 +71,7 @@ class ChemT extends Teacher{
 }
 
 class Kodnest {
-	static void acceptTeacher(Teacher ref) {
+	static void acceptTeacher(Teacher ref) {//acceptTeacher Is A Polymorphism
 	ref.markAttendance();
 	ref.teach();
 	}

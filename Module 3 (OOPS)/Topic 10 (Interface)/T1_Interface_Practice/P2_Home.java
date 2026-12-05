@@ -5,7 +5,7 @@ public interface P2_Home {
 	void turnoff();
 }
 
-class SmartLight implements P2_Home {
+class SmartLight1 implements P2_Home {
 	public void turnon() {
 		System.out.println("Smart light turns on with adjustable brightness");
 	}
@@ -14,7 +14,7 @@ class SmartLight implements P2_Home {
 	}
 }
 
-class SmartSecurity implements P2_Home {
+class SmartSecurity1 implements P2_Home {
 	public void turnon() {
 		System.out.println("Security system armed");
 	}
@@ -25,10 +25,10 @@ class SmartSecurity implements P2_Home {
 
 class Main2{
 	public static void main(String[] args) {
-		Light(new SmartLight());
-		Light(new SmartSecurity());
+		Home(new SmartLight1());
+		Home(new SmartSecurity1());
 	}
-	public static void Light(P2_Home sd) {
+	public static void Home(P2_Home sd) {
 			sd.turnoff();
 			sd.turnoff();
 	}
