@@ -5,15 +5,15 @@ class Course {
 	String courseCode;
 	int enrollmentLimit;
 	
-	public Course(String courseName) {
-		this(courseName, "UNSET", 100);
+	public Course(String courseName) {// 1First Obj Came Here
+		this(courseName, "UNSET", 100);// Saw Coursename unset so skip the 2nd Cosn and goes to 3rd one
 	}
 	
-	public Course(String courseName, String courseCode) {
-		this(courseName, courseCode, 100);
+	public Course(String courseName, String courseCode) {//2
+		this(courseName, courseCode, 100);//2
 	}
 	
-	public Course(String courseName, String courseCode, int enrollmentLimit) {
+	public Course(String courseName, String courseCode, int enrollmentLimit) {// 1 , 2 , 3rd uses only this one
 		this.courseName = courseName;
 		this.courseCode = courseCode;
 		this.enrollmentLimit = enrollmentLimit;

@@ -1,6 +1,52 @@
 package T7_Super_Constructor_Chaining;
 
-/*  About - 
+
+/* 
+What is Implicit Super() Call in Java?
+Implicit super() call means Java automatically calls the parent class's no-argument constructor when a
+child class constructor is executed.
+
+In simple words, whenever we create an object of a child class, Java automatically tries to execute the parent
+class constructor first.
+1. Example
+class Parent {
+	Parent() {
+	System.out.println("Parent Constructor");
+	}
+}
+class Child extends Parent {
+	Child() {
+	System.out.println("Child Constructor");
+	}
+}
+public class Main {
+	public static void main(String[] args) {
+	Child obj = new Child();
+	}
+}
+Output:
+Parent Constructor
+Child Constructor
+
+2. Why does Parent Constructor execute first?
+Because Java automatically inserts super() inside the child constructor.
+
+So internally, Java treats this:
+	class Child {
+		Child() {
+		System.out.println("Child Constructor");
+		}
+	}
+	As this:
+	class Child {
+		Child() {
+		super(); // Automatically inserted by Java
+		System.out.println("Child Constructor");
+		}
+	}
+Here, super() calls the parent class's no-argument constructor.
+  
+    About - 
 	Standard Definition:
 	In Java, implicit super() refers to the automatic call to the no-argument
 	constructor of the parent class that the compiler inserts at the beginning of a

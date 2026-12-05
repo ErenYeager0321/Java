@@ -2,7 +2,7 @@ package T9_Method_Types;
 
 class Teacher {
 	String name;
-	void MarkAttendance() { // Child Specific Behaviour Bcz Inka Parent Object Hai
+	void MarkAttendance() { // Child Specific Behaviour Bcz Default me har kisi ka Parent Object Hai
 		System.out.println(name + " Teacher is MArking Attendace");
 	}
 	void Teach() { // Child Specific Behaviour

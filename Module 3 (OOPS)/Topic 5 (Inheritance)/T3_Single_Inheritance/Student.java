@@ -9,6 +9,7 @@ class Human {
 		System.out.println(" Name: " + Name + ","+ " Age: " + Age);
 	}
 }
+
 class Student1 extends Human{
 	// Declare name and age attributes
 	String StudentID;

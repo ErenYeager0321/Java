@@ -85,14 +85,12 @@ class Demo4 extends Demo{
 }
 		Go Down ↓                       Go up ↑
 		Decreasing                      Increasing                   
-		Visibility 						Visibility  
+		Visibility 						Visibility
+							  
 		Public							Public
 		protected						protected
 		default(packagelevel)			default(packagelevel)
 		private                         private
-
-
-
 
 */
 public class About {

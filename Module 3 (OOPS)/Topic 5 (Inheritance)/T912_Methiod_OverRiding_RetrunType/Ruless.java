@@ -54,7 +54,7 @@ package T912_Methiod_OverRiding_RetrunType;
 class StreetFood {
 	public String makeSnack() {
 		System.out.println("StreetFood Executed");
-	return "Plain Samosa";
+		return "Plain Samosa";
 	}
 }
 	
@@ -62,7 +62,7 @@ class SpicyStreetFood extends StreetFood {
 	@Override
 	public String makeSnack() {
 		System.out.println("SpicyStreetFood Executed");
-	return "Spicy Samosa with Chutney and Chaat Masala"; // Same return type (String)
+		return "Spicy Samosa with Chutney and Chaat Masala"; // Same return type (String)
 	}
 }
 
@@ -85,7 +85,7 @@ class Samosa extends Food {
 class StreetFood1 {
 	public Food makeSnack() {
 		System.out.println("StreetFood1 Executed");
-	return new Food();
+	return new Food();// A parent using using Return type of another parent
 	}
 }
 
@@ -93,7 +93,7 @@ class SpicyStreetFood1 extends StreetFood1 {
 	@Override
 	public Samosa makeSnack() { // Covariant return type (Samosa is a subtype of Food)
 	System.out.println("SpicyStreetFood1 Executed");
-		return new Samosa();
+		return new Samosa();// A Child Using Return Type Of Another Child
 	}
 }
 

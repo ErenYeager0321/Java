@@ -8,6 +8,7 @@ package T8_OverRidden_And_ChildSpecific_Behaviour;
 	anything.
 	2. Overridden Methods - These are methods that the child class changes 
 	(overrides) to provide a different version of the behavior.
+	
 	3. Child-Specific Methods - These methods are created only in the child 
 	class and do not exist in the parent class. They provide new behavior 
 	unique to the child class.
@@ -28,7 +29,7 @@ class Employee {
 	}
 }
 	
-	class Manager extends Employee {
+class Manager extends Employee {
 	// Overridden method
 	void attendMeeting() {
 		System.out.println("Manager is leading a meeting");

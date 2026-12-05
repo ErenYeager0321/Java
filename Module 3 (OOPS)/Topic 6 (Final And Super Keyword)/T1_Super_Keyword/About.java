@@ -1,8 +1,5 @@
 package T1_Super_Keyword;
 /*
-	
-  
-  
     What Exactly is the super Keyword?
 	Simple Explanation:
 	Think of super as a respectful way of saying, "I need help from my parent."

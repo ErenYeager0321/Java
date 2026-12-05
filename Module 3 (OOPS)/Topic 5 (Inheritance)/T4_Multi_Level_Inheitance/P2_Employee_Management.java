@@ -12,7 +12,7 @@ class Person1{
 class Employee1 extends Person1{
 	String Department;
 	void work() {
-		System.out.println(name +" Is Working");
+		System.out.println(name +" Is Working in Department "+ Department);
 	}
 }
 

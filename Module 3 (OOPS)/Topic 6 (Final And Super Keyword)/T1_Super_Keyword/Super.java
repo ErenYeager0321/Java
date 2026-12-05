@@ -16,7 +16,7 @@ class parent {
 class child extends parent {
 	int a = 20;
 	void display1() {
-		super.display();// This Super will call parent class display function
+		super.display();// This Super will call parent class display function/method
 		System.out.println("From Child "+a);
 		System.out.println("From Child "+super.a); // this SUPER will call the Parent class Variable
 		

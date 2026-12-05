@@ -30,7 +30,5 @@ public class BirdApp {
 		Ns.name = "NonVegSparrow";
 		Ns.eat();
 		Ns.fly();
-		
-		
 	}
 }

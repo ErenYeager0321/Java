@@ -70,5 +70,8 @@ class Circle extends Shape {
 }
 
 public class Rules{
-	
+	public static void main(String[] args) {
+		@SuppressWarnings("unused")
+		Circle c  =  new Circle(20);
+	}
 }
