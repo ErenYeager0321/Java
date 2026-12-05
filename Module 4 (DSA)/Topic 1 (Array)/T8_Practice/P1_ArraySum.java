@@ -8,7 +8,7 @@ public class P1_ArraySum {
 		int arr[] = new int[5];
 		
 		for (int i = 0; i < arr.length; i++) {
-			System.out.println("Enter Array "+i);
+			System.out.println("Enter Array "+(i+1));
 			arr[i] = sc.nextInt();
 		}
 		System.out.print("[ ");

@@ -12,7 +12,7 @@ public class T1_JaggedArray {
 		3					0 1 2 3 4
 
 		int arr[][] = new int[4][];// In Jagged(Jig Jag) Array we dont declare no of coloumns/Students
-		arr[0]=new int[4]; //arr[0] Repre Row No. ,  new int[4]; Repre No. Of Coloumns will be in that row
+		arr[0]=new int[4]; //arr[0] Represent Row No. ,  new int[4]; Repre No. Of Coloumns will be in that row
 		arr[1]=new int[2];
 		arr[2]=new int[3];
 		arr[3]=new int[5];

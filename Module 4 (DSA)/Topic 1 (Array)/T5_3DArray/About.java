@@ -1,12 +1,14 @@
 package T5_3DArray;
 /*
 Standard Definition:
-A 3D array is a data structure in which the elements are organized in three dimensions—rows, columns, and depth (layers). You can think of it as a collection of 2D arrays, each
-representing a "slice" of the 3D array.
+A 3D array is a data structure in which the elements are organized in three 
+dimensions—rows, columns, and depth (layers). You can think of it as a 
+collection of 2D arrays, each representing a "slice" of the 3D array.
 
 Simple Explanation:
-A 3D array is an array of arrays. It's like a cube or a stack of grids, where each "grid" is a 2D array. You use three indices (three numbers) to access an element—one for the
-layer (depth), one for the row, and one for the column.
+A 3D array is an array of arrays. It's like a cube or a stack of grids, 
+where each "grid" is a 2D array. You use three indices (three numbers) to 
+access an element—one for the layer (depth), one for the row, and one for the column.
 
 Imagine a bookshelf with several layers. Each layer has rows, and each row has books in columns. To find a specific book, you need three pieces of information: which layer the book is
 on, which row the book is in, and which column the book is placed in.

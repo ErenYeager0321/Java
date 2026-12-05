@@ -6,7 +6,7 @@ import java.util.Scanner;
 Scenario 
 
 Schools Classes Students
-0         0 	012
+0         0 	012(3 Students)
  		  1		012
 
 1 		  0 	012

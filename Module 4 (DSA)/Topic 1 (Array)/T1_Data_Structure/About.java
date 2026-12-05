@@ -2,7 +2,9 @@ package T1_Data_Structure;
 /*
 What Are Data Structures?
 Standard Definition:
-Data structures are specialized formats that allow us to store, organize, and manage data in a way that makes it easy to access and modify. Think of them as the backbone of organizing data in a computer system.
+Data structures are specialized formats that allow us to store, organize, and 
+manage data in a way that makes it easy to access and modify. Think of them as 
+the backbone of organizing data in a computer system.
 
 Simple Explanation:
 Imagine you're at home, and you want to keep your things organized. You wouldn't throw everything into one big pile, right? Instead, you would use different storage tools:
@@ -20,7 +22,8 @@ Primitive data structures are the simplest types of data we use. They include:
 These are the basic types we need to build more complex data structures.
 
 2. Non-Primitive Data Structures
-Non-primitive data structures are more complex and can store many pieces of data. They are divided into two types: linear and non-linear.
+Non-primitive data structures are more complex and can store many pieces of 
+data. They are divided into two types: linear and non-linear.
 
 Linear Data Structures
 Linear data structures store data in a sequence, one after the other. Some examples are:

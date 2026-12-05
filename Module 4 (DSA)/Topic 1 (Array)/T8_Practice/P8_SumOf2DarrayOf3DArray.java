@@ -35,17 +35,17 @@ public class P8_SumOf2DarrayOf3DArray {
 			System.out.println();
 			}
 		}
-
-		int sum = 0;
-		for(int i=0; i<m; i++) {
-			for(int j=0; j<n; j++) {
+//		int sum = 0; No Matter where u implement this but 
+		for(int i=0; i<m; i++) {// its the 3D array Starting
+			int sum = 0;
+			for(int j=0; j<n; j++) {// Its The 2D Array Starting
 				for(int k=0; k<o; k++) {
 					sum += arr[i][j][k];
 				}
 			}
 		System.out.println("Sum of layer "+(i+1)+": " + sum);
-		sum = 0;
+		sum = 0;// this will reset sum for the next row
 		}
 		sc.close();
-		}
+	}
 }

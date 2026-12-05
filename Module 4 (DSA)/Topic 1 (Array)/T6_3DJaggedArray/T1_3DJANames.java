@@ -26,13 +26,13 @@ public class T1_3DJANames {
 		
 		// User Input Initialization
 		for (int i = 0; i <= names.length-1; i++) {
-			System.out.println("Enter No. Classes/1st Dimension Length in School "+i);
+			System.out.println("Enter No. Classes/2nd Dimension Length in School "+i);
 			names[i] = new String[sc.nextInt()][];
 		}
 		
 		for (int i = 0; i <= names.length-1; i++) {
 			for (int j = 0; j <= names[i].length-1; j++) {
-				System.out.println("Enter No. Of Students/2nd Dimension Length In School "+i+" Class "+j);
+				System.out.println("Enter No. Of Students/3rd Dimension Length In School "+i+" Class "+j);
 				names[i][j] = new String[sc.nextInt()];
 			}
 			System.out.println("");
@@ -41,7 +41,7 @@ public class T1_3DJANames {
 		for (int i = 0; i <= names.length-1; i++) {
 			for (int j = 0; j <= names[i].length-1; j++) {
 				for (int k = 0; k <= names[i][j].length-1; k++) {
-					System.out.println("Enter Names/3rd Dimension Length Of Students Class "+i+" School "+j);
+					System.out.println("Enter Names of Students Class "+i+" School "+j);
 					names[i][j][k] = sc.nextLine();
 				}
 			}

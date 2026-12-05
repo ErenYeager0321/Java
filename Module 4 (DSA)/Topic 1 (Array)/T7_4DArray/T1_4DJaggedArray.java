@@ -10,7 +10,7 @@ public class T1_4DJaggedArray {
 		int arr[][][][]=new int[scan.nextInt()][][][];
 
 		for(int i=0;i<=arr.length-1;i++) {
-		System.out.println("Enter no of colege for university "+i);
+		System.out.println("Enter no of college for university "+i);
 		arr[i]=new int[scan.nextInt()][][];
 		}
 		

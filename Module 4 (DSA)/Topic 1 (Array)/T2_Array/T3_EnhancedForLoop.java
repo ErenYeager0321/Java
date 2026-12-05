@@ -8,7 +8,7 @@ public class T3_EnhancedForLoop {
 		int arr[] = new int[4];
 		
 		for (int i = 0; i < arr.length; i++) {
-			System.out.println("Array "+i);
+			System.out.println("Enter Array "+i);
 			arr[i] = sc.nextInt();
 		}
 		//Enhanced FOR Loop For Output

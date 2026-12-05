@@ -1,8 +1,15 @@
 package T2_Array;
 /*
 Introduction to Arrays
-You are creating a program to store and display the marks of 30 students in a class. If you create 30 different variables like student1, student2, ..., student30, you'd have a hard time managing all these variables. Instead, Java provides arrays, which allow you to store all the marks in a single container and access them using an index.
-Arrays help you manage collections of data efficiently, making it much easier to store, access, and modify related data. Whether it's the marks of students or a list of names, arrays in Java provide a clean and structured way to handle such data.
+You are creating a program to store and display the marks of 30 students in a 
+class. If you create 30 different variables like student1, student2, ..., 
+student30, you'd have a hard time managing all these variables. Instead, 
+Java provides arrays, which allow you to store all the marks in a single 
+container and access them using an index.
+Arrays help you manage collections of data efficiently, making it much easier 
+to store, access, and modify related data. Whether it's the marks of students 
+or a list of names, arrays in Java provide a clean and structured way to handle 
+such data.
 What Are Arrays?
 
 Standard Definition:

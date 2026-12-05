@@ -43,8 +43,8 @@ public class P10_Max2DOf3D {
 
 		for(int i=0; i<m; i++) {
 			int max = 0;
-				for(int j=0; j<n; j++) {
-					for(int k=0; k<o; k++) {
+			for(int j=0; j<n; j++) {
+				for(int k=0; k<o; k++) {
 					if(arr[i][j][k] > max) {
 					max = arr[i][j][k];
 					}

@@ -13,8 +13,7 @@ public class T1_Array {
 		System.out.println("Enter No. of Students ");
 		int arr[] = new int[sc.nextInt()];// Creating An Array
 		
-//	Scanner sc = new Scanner(System.in);
-		for(int i=0 ; i<=arr.length-1 ; i++) { // instead of typing 4 we can use arr.length-1(Length is an attribute) and (-1) is bcz array size is 5 and index of arr5 is 4.
+		for(int i=0 ; i<=arr.length-1 ; i++) { // instead of typing 4 we can use arr.length-1(Length is an attribute) and (-1) is bcz array size is 5 and max index of arr5 is 4.
 			System.out.println("Enter Marks Of Student "+i);
 			arr[i] = sc.nextInt();
 		}

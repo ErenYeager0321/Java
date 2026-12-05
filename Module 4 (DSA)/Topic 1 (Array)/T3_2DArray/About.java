@@ -9,10 +9,10 @@ element is accessed using two indices: one for the row and one for the column.
 
 Simple Explanation:
 Think of a 2D array as a spreadsheet or a matrix. Imagine you have a table with rows and columns:
-Subject 1 | Subject 2 | Subject 3
-Student 1 | 85 | 90 | 78
-Student 2 | 88 | 92 | 84
-Student 3 | 75 | 80 | 70
+		Subject 1 | Subject 2 | Subject 3
+Student 1 | 85 |	 90 		| 78
+Student 2 | 88 |	 92 		| 84
+Student 3 | 75 | 	 80 		| 70
 Here, each cell represents a piece of data (marks) stored at the intersection of a row (representing a student) and a column (representing a subject).
 In Java, this is equivalent to a 2D array where:
 * Rows represent the students.
